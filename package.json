@@ -4,9 +4,9 @@
   "description": "projeto forkify",
   "main": "index.js",
   "scripts": {
-    "dev": "npx webpack --mode=development",
-    "build": "npx webpack --mode=production",
-    "start": "npx webpack serve --open"
+    "dev": "webpack --mode=development",
+    "build": "webpack --mode=production",
+    "start": "webpack serve --open"
   },
   "author": "Rafael Tavares",
   "license": "ISC",
