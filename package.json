@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "description": "projeto forkify",
   "main": "index.js",
+  "engines": {
+    "node": ">=20.19.0"
+  },
   "scripts": {
     "dev": "webpack --mode=development",
     "build": "webpack --mode=production",
@@ -48,6 +51,7 @@
     "body-parser": "^2.4.0",
     "fast-uri": "^3.1.9",
     "semver": "^6.3.2",
-    "css-what": "^8.1.0"
+    "css-what": "^8.1.0",
+    "domutils": "^4.1.2"
   }
 }

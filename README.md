@@ -54,6 +54,8 @@ src/
 
 ## Running Locally
 
+Use Node.js 20.19.0 or newer. This minimum is required by the patched `domutils` dependency.
+
 ### 1) Install dependencies
 
 ```bash
